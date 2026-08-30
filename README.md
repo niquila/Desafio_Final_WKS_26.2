@@ -1,1 +1,35 @@
-Projeto ClínicaCare — Análise e Gestão de Dados MédicosEste repositório contém a modelagem, carga de dados e análise de métricas operacionais e financeiras da ClínicaCare. O projeto integra um banco de dados relacional (MySQL) com scripts de extração e consolidação para geração de relatórios estratégicos.  📌 Sobre o ProjetoO ClínicaCare tem como objetivo centralizar o fluxo de atendimento médico, gerenciando desde o cadastro de pacientes e agendamento de consultas até a emissão de prontuários, prescrições e controle financeiro de pagamentos.  A partir desses dados, são gerados relatórios de inteligência de negócios para orientar tomadas de decisão sobre faturamento, ocupação da clínica e política de descontos.  🛠️ Tecnologias UtilizadasBanco de Dados: MySQL (DDL, DML e consultas complexas com JOIN e agregações)  Linguagem / Análise: Python (Pandas) para manipulação e estruturação de dadosFormatos de Saída: Arquivos de dados em .csv e documentações em .docx  🗄️ Estrutura do Banco de DadosO modelo relacional é composto pelas seguintes tabelas principais:  especialidades: Cadastro das áreas médicas, valores base e duração das consultas.  medicos: Informações dos profissionais e disponibilidade de agenda.  medico_especialidade: Tabela associativa (N:N) que mapeia a atuação dos médicos.  pacientes: Registro de clientes e tipo de plano (Particular, Convênio X, Convênio Y).  consultas: Histórico de agendamentos, status (realizada, faltou, cancelada) e horários.  prontuarios: Diagnósticos, sintomas e solicitações de exames associados às consultas.  prescricoes: Medicamentos, dosagens e orientações médicas.  pagamentos: Métodos de pagamento (Pix, Cartão, Dinheiro), descontos e status de quitação.  📊 Principais Insights e Múltiplas VisõesDemanda por Especialidade: Clínica Geral e Pediatria concentram a maior parte dos atendimentos da clínica.  Inadimplência Sob Controle: Mais de 90% das consultas realizadas são quitadas via Pix ou Cartão de Crédito/Débito.  Distribuição de Clientes: Equilíbrio na carteira de pacientes entre atendimentos particulares e convênios.  
+
+            Projeto ClinicaCare - Analise e Gestao de Dados Medicos
+
+O projeto ClinicaCare integra um banco de dados relacional MySQL com analise de dados para gerenciar o fluxo operacional e financeiro de uma clinica medica. Ele consolida registros de pacientes, medicos, especialidades, consultas, prontuarios, prescricoes e pagamentos em relatorios estrategicos.
+
+Tecnologias Utilizadas:
+
+Banco de Dados: MySQL para estruturacao, carga e consultas relacionais  
+Analise de Dados: Python e Pandas para consolidacao das tabelas
+Formatos: Scripts SQL, relatorios em texto e dados em CSV 
+
+Estrutura de Dados:
+
+Especialidades: Areas medicas, valores de consulta e duracao  
+Medicos e Pacientes: Dados cadastrais, disponibilidade e tipo de plano
+Consultas e Prontuarios: Historico de agendamentos, diagnosticos e exames
+Prescricoes e Pagamentos: Medicamentos indicados, recebimentos, descontos e inadimplencia
+
+Principais Resultados:
+
+Demanda concentrada: Clinica Geral e Pediatria lideram os atendimentos
+Baixa inadimplencia: Mais de 90 por cento das consultas realizadas foram quitadas, com predominancia de Pix e Cartao
+Base equilibrada: Distribuicao uniforme entre pacientes particulares e de convenios
+
+Arquivos:
+
+clinica_care_modeloConceitual.brM3: Diagrama do modelo conceitual no brModelo
+clinica_care_modeloLogico.docx: Documentação da modelagem lógica e dicionário de dados
+clinica_care_MySql.sql: Script com a estrutura e os dados do banco
+Analise_Consulta.docx: Consultas SQL e indicadores operacionais
+dados_limpos.csv: Tabela única consolidando o histórico completo tratado
+Analise_clínica: Pasta com os arquivos do projeto do Power BI, e analise dos dados tratados
+Analises e Insights.docx: Resumo das analises com recomendacoes 
+dados.csv: Tabela unica consolidando o historico completo
+Dashboard_ClinicaCare.pbix: Diagramas e gráficos derivados desses dados
