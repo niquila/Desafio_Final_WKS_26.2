@@ -1,0 +1,181 @@
+cpf_paciente,tipo_plano,ciclo,atraso_dias,status_pagamento,houve_atraso,atraso_medio_anterior,max_atraso_anterior,numero_atrasos_anterior,risco_inadimplencia,atraso_medio_anterior_tratado
+111.222.333-01,convenio_x,1,10.0,Atrasado,True,0.0,0.0,0.0,Médio,0.0
+111.222.333-01,convenio_x,2,7.4,Atrasado,True,10.0,10.0,1.0,Médio,10.0
+111.222.333-01,convenio_x,3,82.6,Inadimplente,True,8.7,10.0,2.0,Alto,8.7
+111.222.333-01,convenio_x,4,7.1,Atrasado,True,33.333333333333336,82.6,3.0,Médio,33.333333333333336
+111.222.333-01,convenio_x,5,5.7,Atrasado,True,26.775,82.6,4.0,Médio,26.775
+111.222.333-01,convenio_x,6,5.9,Atrasado,True,22.56,82.6,5.0,Médio,22.56
+111.222.333-01,convenio_x,7,0.0,Pago em dia,False,19.783333333333335,82.6,6.0,Baixo,19.783333333333335
+111.222.333-01,convenio_x,8,11.8,Atrasado,True,16.95714285714286,82.6,6.0,Médio,16.95714285714286
+111.222.333-01,convenio_x,9,6.3,Atrasado,True,16.3125,82.6,7.0,Médio,16.3125
+111.222.333-01,convenio_x,10,5.0,Atrasado,True,15.200000000000001,82.6,8.0,Médio,15.200000000000001
+111.222.333-01,convenio_x,11,5.5,Atrasado,True,14.180000000000001,82.6,9.0,Médio,14.180000000000001
+111.222.333-01,convenio_x,12,10.4,Atrasado,True,13.390909090909092,82.6,10.0,Médio,13.390909090909092
+111.222.333-02,particular,1,1.2,Pago em dia,False,0.0,0.0,0.0,Baixo,0.0
+111.222.333-02,particular,2,0.0,Pago em dia,False,1.2,1.2,0.0,Baixo,1.2
+111.222.333-02,particular,3,0.0,Pago em dia,False,0.6,1.2,0.0,Baixo,0.6
+111.222.333-02,particular,4,2.9,Pago em dia,False,0.39999999999999997,1.2,0.0,Baixo,0.39999999999999997
+111.222.333-02,particular,5,0.0,Pago em dia,False,1.025,2.9,0.0,Baixo,1.025
+111.222.333-02,particular,6,0.7,Pago em dia,False,0.82,2.9,0.0,Baixo,0.82
+111.222.333-02,particular,7,0.5,Pago em dia,False,0.7999999999999999,2.9,0.0,Baixo,0.7999999999999999
+111.222.333-02,particular,8,1.8,Pago em dia,False,0.7571428571428571,2.9,0.0,Baixo,0.7571428571428571
+111.222.333-02,particular,9,6.6,Atrasado,True,0.8875,2.9,0.0,Médio,0.8875
+111.222.333-02,particular,10,3.4,Atrasado,True,1.5222222222222221,6.6,1.0,Médio,1.5222222222222221
+111.222.333-02,particular,11,1.4,Pago em dia,False,1.7099999999999997,6.6,2.0,Baixo,1.7099999999999997
+111.222.333-02,particular,12,2.8,Pago em dia,False,1.6818181818181819,6.6,2.0,Baixo,1.6818181818181819
+111.222.333-03,convenio_y,1,10.9,Atrasado,True,0.0,0.0,0.0,Médio,0.0
+111.222.333-03,convenio_y,2,5.8,Atrasado,True,10.9,10.9,1.0,Médio,10.9
+111.222.333-03,convenio_y,3,7.9,Atrasado,True,8.35,10.9,2.0,Médio,8.35
+111.222.333-03,convenio_y,4,79.1,Inadimplente,True,8.200000000000001,10.9,3.0,Alto,8.200000000000001
+111.222.333-03,convenio_y,5,79.9,Inadimplente,True,25.924999999999997,79.1,4.0,Alto,25.924999999999997
+111.222.333-03,convenio_y,6,25.5,Atrasado,True,36.72,79.9,5.0,Médio,36.72
+111.222.333-03,convenio_y,7,54.7,Inadimplente,True,34.85,79.9,6.0,Alto,34.85
+111.222.333-03,convenio_y,8,82.5,Inadimplente,True,37.68571428571429,79.9,7.0,Alto,37.68571428571429
+111.222.333-03,convenio_y,9,52.1,Inadimplente,True,43.2875,82.5,8.0,Alto,43.24175
+111.222.333-03,convenio_y,10,29.9,Atrasado,True,44.266666666666666,82.5,9.0,Médio,43.24175
+111.222.333-03,convenio_y,11,27.3,Atrasado,True,42.83,82.5,10.0,Médio,42.83
+111.222.333-03,convenio_y,12,32.2,Inadimplente,True,41.41818181818182,82.5,11.0,Alto,41.41818181818182
+111.222.333-04,particular,1,1.7,Pago em dia,False,0.0,0.0,0.0,Baixo,0.0
+111.222.333-04,particular,2,0.0,Pago em dia,False,1.7,1.7,0.0,Baixo,1.7
+111.222.333-04,particular,3,0.9,Pago em dia,False,0.85,1.7,0.0,Baixo,0.85
+111.222.333-04,particular,4,4.1,Atrasado,True,0.8666666666666667,1.7,0.0,Médio,0.8666666666666667
+111.222.333-04,particular,5,1.2,Pago em dia,False,1.6749999999999998,4.1,1.0,Baixo,1.6749999999999998
+111.222.333-04,particular,6,0.4,Pago em dia,False,1.5799999999999998,4.1,1.0,Baixo,1.5799999999999998
+111.222.333-04,particular,7,0.6,Pago em dia,False,1.383333333333333,4.1,1.0,Baixo,1.383333333333333
+111.222.333-04,particular,8,1.7,Pago em dia,False,1.2714285714285711,4.1,1.0,Baixo,1.2714285714285711
+111.222.333-04,particular,9,0.0,Pago em dia,False,1.325,4.1,1.0,Baixo,1.325
+111.222.333-04,particular,10,0.0,Pago em dia,False,1.1777777777777778,4.1,1.0,Baixo,1.1777777777777778
+111.222.333-04,particular,11,2.8,Pago em dia,False,1.06,4.1,1.0,Baixo,1.06
+111.222.333-04,particular,12,1.7,Pago em dia,False,1.218181818181818,4.1,1.0,Baixo,1.218181818181818
+111.222.333-05,convenio_x,1,8.4,Atrasado,True,0.0,0.0,0.0,Médio,0.0
+111.222.333-05,convenio_x,2,11.9,Atrasado,True,8.4,8.4,1.0,Médio,8.4
+111.222.333-05,convenio_x,3,5.2,Atrasado,True,10.15,11.9,2.0,Médio,10.15
+111.222.333-05,convenio_x,4,6.7,Atrasado,True,8.5,11.9,3.0,Médio,8.5
+111.222.333-05,convenio_x,5,63.1,Inadimplente,True,8.05,11.9,4.0,Alto,8.05
+111.222.333-05,convenio_x,6,9.0,Atrasado,True,19.060000000000002,63.1,5.0,Médio,19.060000000000002
+111.222.333-05,convenio_x,7,6.4,Atrasado,True,17.383333333333336,63.1,6.0,Médio,17.383333333333336
+111.222.333-05,convenio_x,8,6.8,Atrasado,True,15.814285714285715,63.1,7.0,Médio,15.814285714285715
+111.222.333-05,convenio_x,9,8.9,Atrasado,True,14.6875,63.1,8.0,Médio,14.6875
+111.222.333-05,convenio_x,10,0.0,Pago em dia,False,14.044444444444444,63.1,9.0,Baixo,14.044444444444444
+111.222.333-05,convenio_x,11,7.9,Atrasado,True,12.64,63.1,9.0,Médio,12.64
+111.222.333-05,convenio_x,12,1.3,Pago em dia,False,12.20909090909091,63.1,10.0,Baixo,12.20909090909091
+111.222.333-06,convenio_y,1,20.9,Atrasado,True,0.0,0.0,0.0,Médio,0.0
+111.222.333-06,convenio_y,2,50.3,Inadimplente,True,20.9,20.9,1.0,Alto,20.9
+111.222.333-06,convenio_y,3,61.9,Inadimplente,True,35.599999999999994,50.3,2.0,Alto,35.599999999999994
+111.222.333-06,convenio_y,4,22.7,Atrasado,True,44.36666666666667,61.9,3.0,Médio,43.24175
+111.222.333-06,convenio_y,5,26.9,Atrasado,True,38.949999999999996,61.9,4.0,Médio,38.949999999999996
+111.222.333-06,convenio_y,6,9.7,Atrasado,True,36.54,61.9,5.0,Médio,36.54
+111.222.333-06,convenio_y,7,12.8,Atrasado,True,32.06666666666666,61.9,6.0,Médio,32.06666666666666
+111.222.333-06,convenio_y,8,32.5,Inadimplente,True,29.314285714285713,61.9,7.0,Alto,29.314285714285713
+111.222.333-06,convenio_y,9,12.1,Atrasado,True,29.7125,61.9,8.0,Médio,29.7125
+111.222.333-06,convenio_y,10,20.7,Atrasado,True,27.755555555555553,61.9,9.0,Médio,27.755555555555553
+111.222.333-06,convenio_y,11,63.2,Inadimplente,True,27.05,61.9,10.0,Alto,27.05
+111.222.333-06,convenio_y,12,27.9,Atrasado,True,30.336363636363636,63.2,11.0,Médio,30.336363636363636
+111.222.333-07,particular,1,0.0,Pago em dia,False,0.0,0.0,0.0,Baixo,0.0
+111.222.333-07,particular,2,1.9,Pago em dia,False,0.0,0.0,0.0,Baixo,0.0
+111.222.333-07,particular,3,0.0,Pago em dia,False,0.95,1.9,0.0,Baixo,0.95
+111.222.333-07,particular,4,0.4,Pago em dia,False,0.6333333333333333,1.9,0.0,Baixo,0.6333333333333333
+111.222.333-07,particular,5,2.6,Pago em dia,False,0.575,1.9,0.0,Baixo,0.575
+111.222.333-07,particular,6,0.0,Pago em dia,False,0.9800000000000001,2.6,0.0,Baixo,0.9800000000000001
+111.222.333-07,particular,7,0.0,Pago em dia,False,0.8166666666666668,2.6,0.0,Baixo,0.8166666666666668
+111.222.333-07,particular,8,1.4,Pago em dia,False,0.7000000000000001,2.6,0.0,Baixo,0.7000000000000001
+111.222.333-07,particular,9,1.5,Pago em dia,False,0.7875,2.6,0.0,Baixo,0.7875
+111.222.333-07,particular,10,2.6,Pago em dia,False,0.8666666666666667,2.6,0.0,Baixo,0.8666666666666667
+111.222.333-07,particular,11,2.0,Pago em dia,False,1.04,2.6,0.0,Baixo,1.04
+111.222.333-07,particular,12,1.6,Pago em dia,False,1.1272727272727272,2.6,0.0,Baixo,1.1272727272727272
+111.222.333-08,convenio_x,1,5.3,Atrasado,True,0.0,0.0,0.0,Médio,0.0
+111.222.333-08,convenio_x,2,8.9,Atrasado,True,5.3,5.3,1.0,Médio,5.3
+111.222.333-08,convenio_x,3,43.8,Inadimplente,True,7.1,8.9,2.0,Alto,7.1
+111.222.333-08,convenio_x,4,5.1,Atrasado,True,19.333333333333332,43.8,3.0,Médio,19.333333333333332
+111.222.333-08,convenio_x,5,12.2,Atrasado,True,15.775,43.8,4.0,Médio,15.775
+111.222.333-08,convenio_x,6,13.3,Atrasado,True,15.059999999999999,43.8,5.0,Médio,15.059999999999999
+111.222.333-08,convenio_x,7,5.0,Atrasado,True,14.766666666666666,43.8,6.0,Médio,14.766666666666666
+111.222.333-08,convenio_x,8,3.5,Atrasado,True,13.37142857142857,43.8,7.0,Médio,13.37142857142857
+111.222.333-08,convenio_x,9,9.7,Atrasado,True,12.1375,43.8,8.0,Médio,12.1375
+111.222.333-08,convenio_x,10,11.8,Atrasado,True,11.866666666666667,43.8,9.0,Médio,11.866666666666667
+111.222.333-08,convenio_x,11,2.5,Pago em dia,False,11.86,43.8,10.0,Baixo,11.86
+111.222.333-08,convenio_x,12,4.9,Atrasado,True,11.009090909090908,43.8,10.0,Médio,11.009090909090908
+111.222.333-09,convenio_y,1,27.9,Atrasado,True,0.0,0.0,0.0,Médio,0.0
+111.222.333-09,convenio_y,2,17.8,Atrasado,True,27.9,27.9,1.0,Médio,27.9
+111.222.333-09,convenio_y,3,44.6,Inadimplente,True,22.85,27.9,2.0,Alto,22.85
+111.222.333-09,convenio_y,4,20.8,Atrasado,True,30.099999999999998,44.6,3.0,Médio,30.099999999999998
+111.222.333-09,convenio_y,5,70.5,Inadimplente,True,27.775,44.6,4.0,Alto,27.775
+111.222.333-09,convenio_y,6,28.8,Atrasado,True,36.32,70.5,5.0,Médio,36.32
+111.222.333-09,convenio_y,7,86.1,Inadimplente,True,35.06666666666667,70.5,6.0,Alto,35.06666666666667
+111.222.333-09,convenio_y,8,26.4,Atrasado,True,42.357142857142854,86.1,7.0,Médio,42.357142857142854
+111.222.333-09,convenio_y,9,15.9,Atrasado,True,40.3625,86.1,8.0,Médio,40.3625
+111.222.333-09,convenio_y,10,27.0,Atrasado,True,37.644444444444446,86.1,9.0,Médio,37.644444444444446
+111.222.333-09,convenio_y,11,11.7,Atrasado,True,36.58,86.1,10.0,Médio,36.58
+111.222.333-09,convenio_y,12,15.4,Atrasado,True,34.31818181818182,86.1,11.0,Médio,34.31818181818182
+111.222.333-10,particular,1,2.3,Pago em dia,False,0.0,0.0,0.0,Baixo,0.0
+111.222.333-10,particular,2,4.5,Atrasado,True,2.3,2.3,0.0,Médio,2.3
+111.222.333-10,particular,3,3.1,Atrasado,True,3.4,4.5,1.0,Médio,3.4
+111.222.333-10,particular,4,1.1,Pago em dia,False,3.3000000000000003,4.5,2.0,Baixo,3.3000000000000003
+111.222.333-10,particular,5,0.0,Pago em dia,False,2.75,4.5,2.0,Baixo,2.75
+111.222.333-10,particular,6,3.8,Atrasado,True,2.2,4.5,2.0,Médio,2.2
+111.222.333-10,particular,7,1.6,Pago em dia,False,2.466666666666667,4.5,3.0,Baixo,2.466666666666667
+111.222.333-10,particular,8,1.5,Pago em dia,False,2.3428571428571425,4.5,3.0,Baixo,2.3428571428571425
+111.222.333-10,particular,9,3.9,Atrasado,True,2.2375,4.5,3.0,Médio,2.2375
+111.222.333-10,particular,10,1.0,Pago em dia,False,2.4222222222222225,4.5,4.0,Baixo,2.4222222222222225
+111.222.333-10,particular,11,1.5,Pago em dia,False,2.2800000000000002,4.5,4.0,Baixo,2.2800000000000002
+111.222.333-10,particular,12,1.4,Pago em dia,False,2.209090909090909,4.5,4.0,Baixo,2.209090909090909
+111.222.333-11,convenio_x,1,60.6,Inadimplente,True,0.0,0.0,0.0,Alto,0.0
+111.222.333-11,convenio_x,2,4.6,Atrasado,True,60.6,60.6,1.0,Médio,43.24175
+111.222.333-11,convenio_x,3,37.1,Inadimplente,True,32.6,60.6,2.0,Alto,32.6
+111.222.333-11,convenio_x,4,1.5,Pago em dia,False,34.1,60.6,3.0,Baixo,34.1
+111.222.333-11,convenio_x,5,4.4,Atrasado,True,25.950000000000003,60.6,3.0,Médio,25.950000000000003
+111.222.333-11,convenio_x,6,6.7,Atrasado,True,21.64,60.6,4.0,Médio,21.64
+111.222.333-11,convenio_x,7,10.2,Atrasado,True,19.150000000000002,60.6,5.0,Médio,19.150000000000002
+111.222.333-11,convenio_x,8,64.2,Inadimplente,True,17.871428571428574,60.6,6.0,Alto,17.871428571428574
+111.222.333-11,convenio_x,9,16.6,Atrasado,True,23.6625,64.2,7.0,Médio,23.6625
+111.222.333-11,convenio_x,10,10.5,Atrasado,True,22.87777777777778,64.2,8.0,Médio,22.87777777777778
+111.222.333-11,convenio_x,11,0.0,Pago em dia,False,21.64,64.2,9.0,Baixo,21.64
+111.222.333-11,convenio_x,12,8.7,Atrasado,True,19.672727272727272,64.2,9.0,Médio,19.672727272727272
+111.222.333-12,convenio_y,1,87.9,Inadimplente,True,0.0,0.0,0.0,Alto,0.0
+111.222.333-12,convenio_y,2,19.0,Atrasado,True,87.9,87.9,1.0,Médio,43.24175
+111.222.333-12,convenio_y,3,13.1,Atrasado,True,53.45,87.9,2.0,Médio,43.24175
+111.222.333-12,convenio_y,4,35.0,Inadimplente,True,40.0,87.9,3.0,Alto,40.0
+111.222.333-12,convenio_y,5,22.9,Atrasado,True,38.75,87.9,4.0,Médio,38.75
+111.222.333-12,convenio_y,6,5.5,Atrasado,True,35.58,87.9,5.0,Médio,35.58
+111.222.333-12,convenio_y,7,23.4,Atrasado,True,30.566666666666666,87.9,6.0,Médio,30.566666666666666
+111.222.333-12,convenio_y,8,34.9,Inadimplente,True,29.542857142857144,87.9,7.0,Alto,29.542857142857144
+111.222.333-12,convenio_y,9,13.4,Atrasado,True,30.2125,87.9,8.0,Médio,30.2125
+111.222.333-12,convenio_y,10,41.4,Inadimplente,True,28.344444444444445,87.9,9.0,Alto,28.344444444444445
+111.222.333-12,convenio_y,11,24.0,Atrasado,True,29.65,87.9,10.0,Médio,29.65
+111.222.333-12,convenio_y,12,62.0,Inadimplente,True,29.136363636363637,87.9,11.0,Alto,29.136363636363637
+111.222.333-13,particular,1,0.0,Pago em dia,False,0.0,0.0,0.0,Baixo,0.0
+111.222.333-13,particular,2,0.8,Pago em dia,False,0.0,0.0,0.0,Baixo,0.0
+111.222.333-13,particular,3,4.1,Atrasado,True,0.4,0.8,0.0,Médio,0.4
+111.222.333-13,particular,4,3.6,Atrasado,True,1.633333333333333,4.1,1.0,Médio,1.633333333333333
+111.222.333-13,particular,5,1.1,Pago em dia,False,2.125,4.1,2.0,Baixo,2.125
+111.222.333-13,particular,6,5.7,Atrasado,True,1.92,4.1,2.0,Médio,1.92
+111.222.333-13,particular,7,0.6,Pago em dia,False,2.5500000000000003,5.7,3.0,Baixo,2.5500000000000003
+111.222.333-13,particular,8,1.1,Pago em dia,False,2.2714285714285714,5.7,3.0,Baixo,2.2714285714285714
+111.222.333-13,particular,9,0.0,Pago em dia,False,2.125,5.7,3.0,Baixo,2.125
+111.222.333-13,particular,10,3.6,Atrasado,True,1.8888888888888888,5.7,3.0,Médio,1.8888888888888888
+111.222.333-13,particular,11,2.4,Pago em dia,False,2.06,5.7,4.0,Baixo,2.06
+111.222.333-13,particular,12,1.1,Pago em dia,False,2.090909090909091,5.7,4.0,Baixo,2.090909090909091
+111.222.333-14,convenio_x,1,6.1,Atrasado,True,0.0,0.0,0.0,Médio,0.0
+111.222.333-14,convenio_x,2,8.8,Atrasado,True,6.1,6.1,1.0,Médio,6.1
+111.222.333-14,convenio_x,3,5.5,Atrasado,True,7.45,8.8,2.0,Médio,7.45
+111.222.333-14,convenio_x,4,6.6,Atrasado,True,6.8,8.8,3.0,Médio,6.8
+111.222.333-14,convenio_x,5,9.4,Atrasado,True,6.75,8.8,4.0,Médio,6.75
+111.222.333-14,convenio_x,6,10.3,Atrasado,True,7.279999999999999,9.4,5.0,Médio,7.279999999999999
+111.222.333-14,convenio_x,7,10.2,Atrasado,True,7.783333333333334,10.3,6.0,Médio,7.783333333333334
+111.222.333-14,convenio_x,8,5.2,Atrasado,True,8.128571428571428,10.3,7.0,Médio,8.128571428571428
+111.222.333-14,convenio_x,9,0.8,Pago em dia,False,7.7625,10.3,8.0,Baixo,7.7625
+111.222.333-14,convenio_x,10,3.1,Atrasado,True,6.988888888888889,10.3,8.0,Médio,6.988888888888889
+111.222.333-14,convenio_x,11,14.2,Atrasado,True,6.6,10.3,9.0,Médio,6.6
+111.222.333-14,convenio_x,12,6.2,Atrasado,True,7.290909090909091,14.2,10.0,Médio,7.290909090909091
+111.222.333-15,convenio_y,1,20.1,Atrasado,True,0.0,0.0,0.0,Médio,0.0
+111.222.333-15,convenio_y,2,28.4,Atrasado,True,20.1,20.1,1.0,Médio,20.1
+111.222.333-15,convenio_y,3,84.8,Inadimplente,True,24.25,28.4,2.0,Alto,24.25
+111.222.333-15,convenio_y,4,52.6,Inadimplente,True,44.43333333333334,84.8,3.0,Alto,43.24175
+111.222.333-15,convenio_y,5,37.2,Inadimplente,True,46.475,84.8,4.0,Alto,43.24175
+111.222.333-15,convenio_y,6,29.6,Atrasado,True,44.62,84.8,5.0,Médio,43.24175
+111.222.333-15,convenio_y,7,30.8,Inadimplente,True,42.11666666666667,84.8,6.0,Alto,42.11666666666667
+111.222.333-15,convenio_y,8,9.2,Atrasado,True,40.5,84.8,7.0,Médio,40.5
+111.222.333-15,convenio_y,9,13.7,Atrasado,True,36.5875,84.8,8.0,Médio,36.5875
+111.222.333-15,convenio_y,10,19.9,Atrasado,True,34.044444444444444,84.8,9.0,Médio,34.044444444444444
+111.222.333-15,convenio_y,11,42.9,Inadimplente,True,32.63,84.8,10.0,Alto,32.63
+111.222.333-15,convenio_y,12,27.2,Atrasado,True,33.56363636363636,84.8,11.0,Médio,33.56363636363636
